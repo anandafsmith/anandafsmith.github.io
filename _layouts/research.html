@@ -16,7 +16,13 @@ layout: default
     <!-- <h3 class="fw-bold border-bottom pb-3 mb-5">Research</h3> -->
     <div class="row gx-0 mb-3 pb-5 pt-3">
         <!-- <br> -->
-      <h4>{{ project.title }}</h4>
+      <h4>{{ project.title }} 
+      {% if project.paper %}
+        <a href={{project.paper}}>[paper here]</a>
+      {% else %}
+        [paper in prep]
+      {% endif %}
+      </h4>
       <div class="col-md-7 pe-2">{{ project.content }}</div>
       <div class="col-md-5" style="text-align: center;">
         <img src="{{ site.github.url }}/assets/img/{{ project.picture}}" alt="{{ project.alt }}" style="vertical-align: middle;" width="{{project.width}}"/>
@@ -32,7 +38,13 @@ layout: default
     <!-- <h3 class="fw-bold border-bottom pb-3 mb-5">Research</h3> -->
     <div class="row gx-0 mb-3 pb-5 pt-3">
         <!-- <br> -->
-      <h4>{{ project.title }}</h4>
+      <h4>{{ project.title }}
+      {% if project.paper %}
+        <a href={{project.paper}}>[paper here]</a>
+      {% else %}
+        [paper in prep]
+      {% endif %}
+      </h4>
       <div class="col-md-7 pe-2">{{ project.content }}</div>
       <div class="col-md-5" style="text-align: center;">
         <img src="{{ site.github.url }}/assets/img/{{ project.picture }}" alt="{{ project.alt }}" style="vertical-align: middle;" width="{{ project.width}}">

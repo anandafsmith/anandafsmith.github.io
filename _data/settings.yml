@@ -1,7 +1,7 @@
 menu:
 - {name: 'home', url: '/'}
 - {name: 'research', url: '/research'}
-- {name: 'cv', url: '/ananda_smith_cv.pdf'}
+- {name: 'cv', url: '/cv.pdf'}
 
 # friends:
 # - {name: 'josh', url: 'https://joshott.net'}
