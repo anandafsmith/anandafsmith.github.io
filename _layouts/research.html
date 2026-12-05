@@ -3,11 +3,12 @@ layout: default
 ---
 <div class="row gx-0 mb-3 pb-4 border-bottom">
   <h3 class="fw-bold">research</h3>
-  <p>Welcome to my research page! 
-    Thus far in my PhD, I have primarily worked on applications of the effective field theory of large scale structure, but I am interested in the intersection between theoretical and data-driven cosmology more broadly. 
-    See below for graduate-level and undergraduate-level antics.
+  <p>I work on the effective field theory of large-scale structure (EFTofLSS) and applications thereof to cosmological inference.
+    Currently I am thinking about <b>EFTofLSS at two-loop order</b> and <b>open EFTs</b>; hopefully more on this soon.
+    See below for past antics, both graduate and undergraduate level.
   </p>
   {{content}}
+  
 </div>
 
 <div class="row gx-0 mb-3 pb-5 border-bottom pt-3">
@@ -20,8 +21,6 @@ layout: default
       <h4>{{ project.title }} 
       {% if project.paper %}
         <a href={{project.paper}}>[paper here]</a>
-      {% else %}
-        [paper in prep]
       {% endif %}
       </h4>
       <div class="col-md-7 pe-2">{{ project.content }}</div>
@@ -42,8 +41,6 @@ layout: default
       <h4>{{ project.title }}
       {% if project.paper %}
         <a href={{project.paper}}>[paper here]</a>
-      {% else %}
-        [paper in prep]
       {% endif %}
       </h4>
       <div class="col-md-7 pe-2">{{ project.content }}</div>
