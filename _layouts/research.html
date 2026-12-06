@@ -3,8 +3,7 @@ layout: default
 ---
 <div class="row gx-0 mb-3 pb-4 border-bottom">
   <h3 class="fw-bold">research</h3>
-  <p>I work on the effective field theory of large-scale structure (EFTofLSS) and applications thereof to cosmological inference.
-    Currently I am thinking about <b>EFTofLSS at two-loop order</b> and <b>open EFTs</b>; hopefully more on this soon.
+  <p>Currently I am thinking about <b>applications of effective field theory (EFT) of large-scale structure at two-loop order</b> and <b>open EFT formulations of hydrodynamics</b>; hopefully more on this soon.
     See <a href="https://inspirehep.net/authors/2973845">InspireHEP</a>/<a href="https://arxiv.org/search/astro-ph?searchtype=author&query=Smith,+A+F">arXiv</a> for my publications or below for past antics.
   </p>
   {{content}}
@@ -18,12 +17,13 @@ layout: default
     <!-- <h3 class="fw-bold border-bottom pb-3 mb-5">Research</h3> -->
     <div class="row gx-0 mb-3 pb-5 pt-3">
         <!-- <br> -->
-      <h4>{{ project.title }} 
-      {% if project.paper %}
-        <a href={{project.paper}}>[paper here]</a>
-      {% endif %}
-      </h4>
-      <div class="col-md-7 pe-2">{{ project.content }}</div>
+      <h4>{{ project.title }}</h4>
+      <div class="col-md-7 pe-2">
+        {% if project.paper %}
+          <p>[<em><a href={{project.paper}}>paper here</a></em>]</p>
+        {% endif %}
+        {{ project.content }}
+      </div>
       <div class="col-md-5" style="text-align: center;">
         <img src="{{ site.github.url }}/assets/img/{{ project.picture}}" alt="{{ project.alt }}" style="vertical-align: middle;" width="{{project.width}}"/>
       </div>
@@ -38,12 +38,13 @@ layout: default
     <!-- <h3 class="fw-bold border-bottom pb-3 mb-5">Research</h3> -->
     <div class="row gx-0 mb-3 pb-5 pt-3">
         <!-- <br> -->
-      <h4>{{ project.title }}
-      {% if project.paper %}
-        <a href={{project.paper}}>[paper here]</a>
-      {% endif %}
-      </h4>
-      <div class="col-md-7 pe-2">{{ project.content }}</div>
+      <h4>{{ project.title }}</h4>
+      <div class="col-md-7 pe-2">
+        {% if project.paper %}
+          <p>[<em><a href={{project.paper}}>paper here</a></em>]</p>
+        {% endif %}
+        {{ project.content }}
+      </div>
       <div class="col-md-5" style="text-align: center;">
         <img src="{{ site.github.url }}/assets/img/{{ project.picture }}" alt="{{ project.alt }}" style="vertical-align: middle;" width="{{ project.width}}">
       </div>
